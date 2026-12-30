@@ -1,0 +1,21 @@
+# Dependencias y builds
+.venv/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Secretos (solo se versionan los .env.example)
+.env
+.env.*
+!.env.example
+
+# Datos locales
+data/
+*.duckdb
+
+# Editor / SO
+.DS_Store
+.vscode/
+.idea/
+*.log
